@@ -1,0 +1,38 @@
+[
+  {
+    "features": "booking-time",
+    "model": "baseline (mean fare)",
+    "MAE_usd": 7.38,
+    "R2": -0.001
+  },
+  {
+    "features": "booking-time",
+    "model": "linear regression",
+    "MAE_usd": 1.76,
+    "R2": 0.925
+  },
+  {
+    "features": "booking-time",
+    "model": "gradient boosting",
+    "MAE_usd": 1.52,
+    "R2": 0.921
+  },
+  {
+    "features": "post-trip",
+    "model": "baseline (mean fare)",
+    "MAE_usd": 7.38,
+    "R2": -0.001
+  },
+  {
+    "features": "post-trip",
+    "model": "linear regression",
+    "MAE_usd": 0.77,
+    "R2": 0.954
+  },
+  {
+    "features": "post-trip",
+    "model": "gradient boosting",
+    "MAE_usd": 0.69,
+    "R2": 0.943
+  }
+]
